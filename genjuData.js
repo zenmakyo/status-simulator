@@ -3944,7 +3944,7 @@ changePoint: { s: 12, a: 21, d: 15, l: 0 },
 563: { name: "鋼鉄オオヒラタ", itemName: "大成鉱の枷", class: "B", attribute: "地",
 uniqueValue: { s: 21.5, a: 11.6, d: 9.95, l: 1 },
 changePoint: { s: 8, a: 13, d: 12, l: 0 },
-  changesTo: [ 0, 1, 889 ],
+  changesTo: [ 0, 1, 889, 1005 ],
  changeType: "normal"
              },
 
@@ -6842,7 +6842,7 @@ changePoint: { s: 12, a: 28, d: 16, l: 0 },
 977: { name: "穢心の業・レイラク", itemName: "貪欲の望攫", class: "S", attribute: "魔",
 uniqueValue: { s: 31.1, a: 17.15, d: 11.2, l: 1.3 },
 changePoint: { s: 12, a: 20, d: 13, l: 0 },
-  changesTo: [ 0, 1 ],
+  changesTo: [ 0, 1, 1006 ],
  changeType: "normal"
              },
 
@@ -7031,6 +7031,20 @@ changePoint: { s: 16, a: 15, d: 27, l: 0 },
 1004:{ name: "メタトロン", itemName: "天書の黒晶", class: "SS", attribute: "無",
 uniqueValue: { s: 39.6, a: 24.6, d: 13.2, l: 2 },
 changePoint: { s: 15, a: 28, d: 15, l: 0 },
+  changesTo: [ 0, 1 ],
+ changeType: "normal"
+             },
+
+1005:{ name: "納骨堂の爪牙", itemName: "食屍鬼写本", class: "A", attribute: "魔",
+uniqueValue: { s: 23.85, a: 12.25, d: 15.8, l: 1 },
+changePoint: { s: 9, a: 14, d: 18, l: 0 },
+  changesTo: [ 0, 1 ],
+ changeType: "normal"
+             },
+
+1006:{ name: "納骨堂の葬神", itemName: "光亡き冥門", class: "SS", attribute: "魔",
+uniqueValue: { s: 40.5, a: 21.5, d: 12.4, l: 1 },
+changePoint: { s: 15, a: 24, d: 14, l: 0 },
   changesTo: [ 0, 1 ],
  changeType: "normal"
              },
