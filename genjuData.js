@@ -2817,7 +2817,7 @@ changePoint: { s: 15, a: 17, d: 13, l: 0 },
 402: { name: "幽寂たる側仕え", itemName: "蒼流蘇", class: "B", attribute: "霊",
 uniqueValue: { s: 31.2, a: 7.7, d: 7.9, l: 1 },
 changePoint: { s: 12, a: 9, d: 9, l: 0 },
-  changesTo: [ 0, 1, 50 ],
+  changesTo: [ 0, 1, 50, 576 ],
  changeType: "normal"
              },
 
