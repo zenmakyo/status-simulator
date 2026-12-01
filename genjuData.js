@@ -395,7 +395,7 @@ changePoint: { s: 10, a: 10, d: 11, l: 0 },
  56: { name: "ランド・レイズ", itemName: "深海の結晶", class: "B", attribute: "地",
 uniqueValue: { s: 25, a: 9.4, d: 9.3, l: 1 },
 changePoint: { s: 10, a: 11, d: 11, l: 0 },
-  changesTo: [ 0, 1, 68, 72, 173, 238, 321, 440, 616 ],
+  changesTo: [ 0, 1, 68, 72, 173, 238, 321, 440, 616, 1007 ],
  changeType: "normal"
              },
 
@@ -2236,7 +2236,7 @@ changePoint: { s: 16, a: 19, d: 15, l: 0 },
 319: { name: "ルドラ", itemName: "祈雨の金飾", class: "S", attribute: "霊",
 uniqueValue: { s: 38.8, a: 12.4, d: 13.38, l: 1 },
 changePoint: { s: 15, a: 14, d: 15, l: 0 },
-  changesTo: [ 0, 1, 533, 766 ],
+  changesTo: [ 0, 1, 533, 766, 1008 ],
  changeType: "normal"
              },
 
@@ -3734,7 +3734,7 @@ changePoint: { s: 13, a: 20, d: 16, l: 0 },
 533: { name: "シヴァ", itemName: "三叉置香", class: "SS", attribute: "霊",
 uniqueValue: { s: 41.7, a: 13.1, d: 16.8, l: 1 },
 changePoint: { s: 16, a: 15, d: 19, l: 0 },
-  changesTo: [ 0, 1 ],
+  changesTo: [ 0, 1, 1008 ],
  changeType: "normal"
              },
 
@@ -7045,6 +7045,20 @@ changePoint: { s: 9, a: 14, d: 18, l: 0 },
 1006:{ name: "納骨堂の葬神", itemName: "光亡き冥門", class: "SS", attribute: "魔",
 uniqueValue: { s: 40.5, a: 21.5, d: 12.4, l: 1 },
 changePoint: { s: 15, a: 24, d: 14, l: 0 },
+  changesTo: [ 0, 1 ],
+ changeType: "normal"
+             },
+
+1007:{ name: "藻包のコンヴィ", itemName: "ケルプランター", class: "B", attribute: "霊",
+uniqueValue: { s: 26, a: 10, d: 9.8, l: 1 },
+changePoint: { s: 10, a: 12, d: 11, l: 0 },
+  changesTo: [ 0, 1, 321, 440 ],
+ changeType: "normal"
+             },
+
+1008:{ name: "大嶽丸", itemName: "天変叛逆", class: "SS", attribute: "獣",
+uniqueValue: { s: 51.5, a: 15, d: 17.8, l: 1 },
+changePoint: { s: 20, a: 17, d: 20, l: 0 },
   changesTo: [ 0, 1 ],
  changeType: "normal"
              },
